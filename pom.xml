@@ -75,7 +75,7 @@ limitations under the License.
     <!-- An application's own, older Caffeine: BundledCaffeineConsumerIT runs the SDK beside it.
          Never raised, like slf4j17.version. -->
     <caffeine.application.version>2.9.3</caffeine.application.version>
-    <micrometer.version>1.17.2</micrometer.version>
+    <micrometer.version>1.18.0</micrometer.version>
     <!-- The OpenTelemetry API (keytend-kmip-opentelemetry); its SDK only in that module's tests. -->
     <opentelemetry.version>1.68.0</opentelemetry.version>
     <picocli.version>4.7.7</picocli.version>
