@@ -80,11 +80,11 @@ limitations under the License.
     <opentelemetry.version>1.68.0</opentelemetry.version>
     <picocli.version>4.7.7</picocli.version>
     <jackson.version>3.2.4</jackson.version>
-    <bouncycastle.version>1.86</bouncycastle.version>
-    <awaitility.version>4.3.0</awaitility.version>
+    <bouncycastle.version>1.87</bouncycastle.version>
+    <awaitility.version>4.4.1</awaitility.version>
     <jqwik.version>1.10.2</jqwik.version>
     <testcontainers.version>2.0.5</testcontainers.version>
-    <h2.version>2.5.252</h2.version>
+    <h2.version>2.6.260</h2.version>
     <errorprone.version>2.52.0</errorprone.version>
     <!-- The newest google-java-format that runs on JDK 17; see the google-java-format-jdk25 profile. -->
     <google-java-format.version>1.28.0</google-java-format.version>
